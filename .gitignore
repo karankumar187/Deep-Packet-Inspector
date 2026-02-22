@@ -1,0 +1,21 @@
+# Build artifacts
+dpi_engine
+dpi_engine.exe
+*.o
+*.obj
+build/
+
+# Generated output captures (not meaningful to track)
+output*.pcap
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
